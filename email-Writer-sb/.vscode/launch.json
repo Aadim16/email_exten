@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-EmailWriterSbApplication<email-Writer-sb>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.email.email_Writer.EmailWriterSbApplication",
+            "projectName": "email-Writer-sb",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

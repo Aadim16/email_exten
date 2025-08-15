@@ -1,0 +1,15 @@
+body {
+  background-color: #fff;
+  color: black;
+  text-align: center;
+
+  /* Center everything */
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 100vh;           /* full screen height */
+  margin: 0;               /* remove default browser margin */
+}
+.btn{
+  background-color: #0084ff;
+}
